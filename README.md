@@ -42,55 +42,17 @@ I enjoy turning ideas into working applications and exploring how cloud technolo
 
 ---
 
-## 🚀 Featured Projects
 
-### 1. Cloud Task Management Platform
+## 📊 GitHub Overview
 
-A containerized FastAPI application with automated CI/CD and AWS infrastructure provisioned using Terraform.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aditiz11&show_icons=true&hide_border=true&bg_color=00000000&title_color=2878B5&icon_color=2878B5&text_color=808080" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditiz11&layout=compact&hide_border=true&bg_color=00000000&title_color=2878B5&text_color=808080" height="165" />
+</p>
 
-**Technologies:** Python, FastAPI, Docker, GitHub Actions, Terraform, AWS ECR, ECS Fargate, DynamoDB and Application Load Balancer.
-
-[View Project →](https://github.com/aditiz11/docker-cicd-fastapi)
-
-### 2. AWS Serverless Task Manager
-
-A serverless task management API built using AWS managed services.
-
-**Technologies:** Python, AWS Lambda, API Gateway and DynamoDB.
-
-[View Project →](https://github.com/aditiz11/aws-serverless-task-manager)
-
-### 3. AWS Infrastructure with Terraform
-
-An Infrastructure as Code project for provisioning and managing AWS infrastructure.
-
-**Technologies:** Terraform, AWS EC2 and VPC.
-
-[View Project →](https://github.com/aditiz11/aws-terraform-infrastructure)
-
-### 4. Linux Server Deployment
-
-A Linux web server deployment project using an AWS EC2 instance and Nginx.
-
-**Technologies:** AWS EC2, Ubuntu, Nginx and Linux.
-
-[View Project →](https://github.com/aditiz11/aws-linux-server-deployment)
-
-### 5. Smart Semantic Search
-
-A Python application exploring semantic search and document retrieval.
-
-**Technologies:** Python and semantic search.
-
-[View Project →](https://github.com/aditiz11/smart-semantic-search)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aditiz11&show_icons=true&theme=transparent&hide_border=true&title_color=2878B5&icon_color=2878B5)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aditiz11&layout=compact&theme=transparent&hide_border=true&title_color=2878B5)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aditiz11&hide_border=true&background=00000000&ring=2878B5&fire=2878B5&currStreakLabel=2878B5" height="165" />
+</p>
 
 ---
 
